@@ -33,6 +33,80 @@ footer{background:#0b2048;color:#dbeafe;padding:30px 0}footer .foot{display:flex
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding:38px 0 50px}.hero-art{min-height:190px}.nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.month-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.wrap{padding:0 15px}.grid,.month-grid,.timeline{grid-template-columns:1fr}.section h2{font-size:23px}.hero p{font-size:15px}.topbar{padding:13px 0}.card{padding:17px}}
 @media print{header{background:#fff!important;color:#111}.hero p,.eyebrow{color:#333}.nav,.toolbar,.btn{display:none!important}body{background:#fff}.card,.table-wrap{box-shadow:none;break-inside:avoid}}
+
+/* ===== Refined visual system: Chee Tong Kokurikulum ===== */
+:root{
+ --navy:#10264b;--blue:#244b78;--green:#557a58;--lime:#9dbb8a;
+ --gold:#d6ad58;--ink:#202b3b;--muted:#687588;--paper:#f4f2ec;
+ --white:#fff;--line:#e6e1d6;--shadow:0 16px 42px rgba(22,37,59,.075)
+}
+body{background:var(--paper);color:var(--ink);font-size:15px;line-height:1.7}
+.wrap{max-width:1280px;padding-left:clamp(18px,4vw,54px);padding-right:clamp(18px,4vw,54px)}
+header{background:linear-gradient(118deg,#0c1f3e 0%,#17385f 58%,#345b4a 100%)}
+header:before{content:"";position:absolute;inset:0;opacity:.16;pointer-events:none;background-image:radial-gradient(#fff 0.7px,transparent .7px);background-size:22px 22px;mask-image:linear-gradient(90deg,black,transparent 75%)}
+header:after{width:560px;height:560px;right:-150px;top:-280px;border-color:#d6ad5840;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}
+.topbar{padding:22px 0 18px;border-bottom:1px solid #ffffff20}
+.crest{width:54px;height:54px;border-radius:18px;background:linear-gradient(145deg,#fff,#eee7d7);color:var(--navy);font-size:27px;border:1px solid #d6ad5870}
+.brand strong{font-size:14px;letter-spacing:.12em}
+.nav{gap:4px}.nav a{font-size:12px;padding:9px 12px;color:#f2f5f9;border:1px solid transparent}
+.nav a:hover{background:#ffffff12;border-color:#ffffff28}
+.hero{padding:clamp(58px,8vw,100px) 0 clamp(62px,8vw,104px);grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,70px)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#e8ca87;letter-spacing:.2em}
+.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+h1{font-size:clamp(42px,5.6vw,70px);line-height:1.02;letter-spacing:-.055em;font-weight:800;margin:20px 0}
+.hero p{font-size:clamp(16px,1.5vw,19px);line-height:1.8;color:#d8e1ec;max-width:610px}
+.pill{border-color:#d6ad5870;background:#ffffff0d;color:#f7e8c3;padding:10px 16px}
+.hero-art{min-height:340px;border-radius:34px;border:1px solid #d6ad5860;background:linear-gradient(145deg,#ffffff18,#ffffff06);box-shadow:inset 0 1px #ffffff25,0 24px 55px #07172a45}
+.hero-art .big{font-size:clamp(100px,12vw,150px);filter:drop-shadow(0 16px 22px #0005)}
+.orbit{width:245px;height:245px;border-color:#e5c77a70;box-shadow:0 0 0 24px #ffffff08,0 0 0 50px #ffffff05}
+.art-label{bottom:25px;background:#f4e6c5;color:#263c57;letter-spacing:.12em;padding:9px 16px}
+main{padding-top:48px;padding-bottom:90px}
+.section{margin:38px 0 64px;scroll-margin-top:25px}
+.section-head{margin-bottom:24px}
+.kicker{color:#8b6a2e;letter-spacing:.19em}
+.section h2{font-size:clamp(26px,3vw,34px);color:var(--navy);letter-spacing:-.04em}
+.section h2 span{font-size:14px;color:#778294;font-weight:500;margin-top:8px}
+.grid{gap:18px}
+.card{border:1px solid #e8e3d9;border-radius:22px;padding:24px;background:linear-gradient(155deg,#fff 0%,#fdfcf9 100%);box-shadow:0 10px 30px rgba(29,43,61,.045);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+a.card:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(29,43,61,.10);border-color:#d8c28f}
+.card h3{font-size:16px;color:#17365d;letter-spacing:-.01em}
+.card p{line-height:1.75;color:#687588}
+.icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:#f3eddf;font-size:24px;margin-bottom:16px}
+.metric{font-size:32px;color:#244b78;letter-spacing:-.04em}
+.tag{background:#f4eddd;color:#80612d;letter-spacing:.03em}
+.btn{background:#18375d;border-radius:999px;padding:11px 19px;letter-spacing:.01em}
+.btn.light{background:#eee9dd;color:#24405f}
+.table-wrap{border-radius:20px;border-color:#e8e3d9;box-shadow:0 10px 30px rgba(29,43,61,.045)}
+table{font-size:13px}th{background:#eae6dc;color:#314760;padding:15px 16px;letter-spacing:.09em}
+td{padding:14px 16px;line-height:1.65}tbody tr:hover{background:#faf8f2}
+.tabs{gap:9px;margin:18px 0}
+.tab{border-color:#e3ded3;background:#fff;color:#637184;padding:10px 16px;border-radius:999px}
+.tab.active{background:#17375d;border-color:#17375d;color:#fff;box-shadow:0 5px 14px #17375d25}
+.notice{border-left-color:var(--gold);background:#f8f1df;color:#6d5a35;border-radius:0 15px 15px 0;padding:16px 19px;line-height:1.7}
+.month-grid{gap:14px}.month{border-radius:17px;border-color:#e8e3d9;padding:18px;background:#fff;box-shadow:0 7px 20px rgba(29,43,61,.035)}
+.month b{color:#8b6a2e;letter-spacing:.12em}.month p{line-height:1.7;color:#657184}
+.event{border-radius:17px;border-color:#e8e3d9;padding:17px;box-shadow:0 7px 20px rgba(29,43,61,.035)}
+.date{background:#f1eadb;color:#73592c;border-radius:15px}
+details{border-color:#e8e3d9;border-radius:17px;box-shadow:0 6px 18px rgba(29,43,61,.035)}
+summary{padding:17px 20px}details .inside{line-height:1.8}
+footer{background:#0b1d38;border-top:3px solid #c9a75c;padding:38px 0}
+footer small{line-height:1.8}
+@media(max-width:850px){
+ .hero{grid-template-columns:1fr;padding:55px 0 65px}.hero-art{min-height:230px}
+ .nav{display:flex;overflow-x:auto;flex-wrap:nowrap;max-width:100%;padding:8px 0;scrollbar-width:none}
+ .nav::-webkit-scrollbar{display:none}.nav a{white-space:nowrap}
+ .topbar{align-items:flex-start;flex-direction:column;gap:12px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .wrap{padding-left:17px;padding-right:17px}
+ .grid,.month-grid,.timeline{grid-template-columns:1fr}
+ .hero{padding:43px 0 52px}.hero-art{min-height:205px}
+ .section{margin:30px 0 48px}.card{padding:20px}
+ .section-head{align-items:flex-start;flex-direction:column}
+ .nav{width:100%;gap:5px}.nav a{padding:7px 10px;font-size:11px}
+}
+
 </style>
 </head>
 <body>
